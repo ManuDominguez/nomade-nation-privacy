@@ -23,54 +23,81 @@
 </head>
 <body>
   <h1>Política de privacidad — App Nomade Nation</h1>
-  <p class="updated">Última actualización: 16 de octubre de 2026</p>
+  <p class="updated">Última actualización: 28 de diciembre de 2026</p>
 
-  <p>Esta política describe cómo trata los datos la aplicación
-  <strong>Nomade Nation</strong> (en adelante, «la app»), que sirve para ver y
-  controlar los sistemas de las campers Nomade Nation desde el móvil, desde un
-  reloj con Wear OS y desde la pantalla del vehículo (Android Auto).</p>
+  <p><strong>Nomade Nation</strong> es una app para ver y manejar una camper desde
+  el móvil, el reloj y la pantalla del coche. No tiene anuncios, no vende datos y
+  no te sigue.</p>
 
-  <h2>Datos que recopilamos</h2>
-  <p><strong>Ninguno.</strong> La app no recopila, almacena ni comparte datos
-  personales. No tiene cuentas de usuario propias, no usa la ubicación del
-  dispositivo, ni identificadores publicitarios, ni herramientas de analítica.
-  No hay servidores de Nomade Nation que reciban datos de la app.</p>
+  <h2>Dónde están tus datos</h2>
+  <p>En el equipo de control de la camper en la que te das de alta, que es de su
+  propietario y es quien responde de ellos. No hay un servidor central que reúna
+  los de todos.</p>
 
-  <h2>Cómo funciona</h2>
-  <p>La app se comunica <strong>con el equipo de control instalado en tu propia
-  camper</strong> para mostrar su estado (batería, agua, temperaturas, luces,
-  etc.) y enviar órdenes (luces, clima, etc.), de una de estas dos formas:</p>
+  <h2>Qué datos se usan</h2>
   <ul>
-    <li><strong>En la red de la camper</strong>: directamente, dentro de su red
-    WiFi.</li>
-    <li><strong>Desde fuera</strong>: a través de un túnel cifrado (HTTPS) que el
-    propietario aloja en ese mismo equipo. Ese tráfico lo enruta
-    <strong>Cloudflare</strong>, que además controla el acceso: la dirección de
-    correo con la que te identificas la procesa Cloudflare con ese único fin.
-    La app guarda en el móvil la sesión de ese acceso para no pedirla cada vez;
-    no se copia a la nube.</li>
+    <li><strong>Tu nombre, tus apellidos y tu correo</strong>, al dar de alta el
+    móvil: para que los dueños de la camper sepan quién entra.</li>
+    <li><strong>Tu teléfono</strong>, solo si quieres: para avisarte por SMS o con
+    una llamada si salta la alarma. Antes, la camper te manda un SMS con un código
+    para comprobar que es tuyo. La app no lee tus SMS.</li>
+    <li><strong>Tu móvil</strong>: su nombre, su modelo, un número de identificación
+    creado para esa camper y si tiene bloqueo de pantalla. Para reconocerlo y para
+    que los dueños sepan si está protegido.</li>
+    <li><strong>Lo que haces</strong>: la camper apunta las últimas 200 órdenes, con
+    quién las mandó.</li>
+    <li><strong>Lo que escribes</strong>: tus rutinas y tus emisoras favoritas.</li>
+    <li><strong>La dirección para mandarte avisos</strong>, que da Google.</li>
   </ul>
-  <p><strong>El reloj</strong> (Wear OS) no se conecta a la camper ni a internet:
-  le pide los datos al móvil emparejado, por la conexión entre reloj y móvil de
-  Google, y es el móvil quien habla con la camper como se describe arriba.</p>
+  <p>La app no pide tu ubicación, tus contactos ni tus fotos. La posición que ves es
+  la de la camper. El código QR se lee en tu móvil y la imagen no se guarda. La
+  huella la comprueba tu móvil: la app nunca la ve.</p>
 
-  <h2>Permisos</h2>
-  <p>La app solo solicita acceso a la red (Internet / estado de la red) para
-  hablar con el equipo de la camper. No solicita permisos sensibles.</p>
+  <h2>Quién los ve</h2>
+  <p>Los dueños de la camper ven tus datos y lo que has hecho. Tu teléfono no sale
+  entero en la lista: solo sus tres últimas cifras.</p>
 
-  <h2>Terceros</h2>
-  <p>Fuera de la red de la camper, el tráfico pasa por Cloudflare tal como se
-  explica arriba, y le aplica su
-  <a href="https://www.cloudflare.com/privacypolicy/">política de privacidad</a>.
-  La app no envía información a ningún otro tercero. Al distribuirse a través de
-  Google Play, se aplican además las políticas de Google.</p>
+  <h2>Quién más interviene</h2>
+  <ul>
+    <li><strong>Cloudflare</strong> lleva la conexión cuando no estás en la camper.
+    Si entras con tu correo, lo comprueba
+    (<a href="https://www.cloudflare.com/privacypolicy/">su política de privacidad</a>).</li>
+    <li><strong>Google</strong> entrega los avisos: van cifrados, y no puede leerlos.
+    También recibe datos técnicos de su lector de QR
+    (<a href="https://policies.google.com/privacy?hl=es">su política de privacidad</a>).</li>
+    <li><strong>Telegram</strong>: si el propietario lo usa, recibe el aviso de que te
+    has dado de alta, con tu nombre.</li>
+    <li><strong>La operadora de teléfono</strong> de la camper, si te manda un SMS
+    (también el del código) o te llama.</li>
+    <li><strong>OpenStreetMap</strong> da los mapas, y ve la dirección de internet de
+    tu móvil y la zona que miras.</li>
+  </ul>
+
+  <h2>Cómo se protegen</h2>
+  <p>Por internet todo va cifrado, y tus datos se mandan cifrados al darte de alta.
+  Dentro de la wifi de la camper, la app habla con ella sin cifrar: esa wifi tiene
+  que tener contraseña.</p>
+
+  <h2>Cuánto tiempo</h2>
+  <p>Hasta que das de baja el móvil. Después quedan tu nombre en las últimas 200
+  órdenes, hasta que entran otras, los avisos ya enviados y las copias de seguridad
+  del propietario.</p>
+
+  <h2 id="borrar">Cómo borrarlos</h2>
+  <p>Pide a un dueño de la camper que quite tu móvil (Ajustes → Móviles → Quitar), o
+  escribe a <a href="mailto:info@nomade-nation.com">info@nomade-nation.com</a>, aunque
+  ya no tengas la app. Se borran tu nombre, tu correo, tu teléfono y las claves de tu
+  móvil. También puedes pedir ver tus datos o corregirlos, y reclamar ante la
+  <a href="https://www.aepd.es/">Agencia Española de Protección de Datos</a>.</p>
+
+  <h2>Menores</h2>
+  <p>La app no está dirigida a niños.</p>
 
   <h2>Cambios</h2>
-  <p>Si esta política cambia, se actualizará esta misma página con una nueva fecha.</p>
+  <p>Si esto cambia, se dirá en esta página, con su fecha.</p>
 
   <h2>Contacto</h2>
-  <p>Para cualquier duda sobre privacidad:
-  <a href="mailto:info@nomade-nation.com">info@nomade-nation.com</a></p>
+  <p><a href="mailto:info@nomade-nation.com">info@nomade-nation.com</a></p>
 
   <footer>Nomade Nation · <a href="https://nomade-nation.com">nomade-nation.com</a></footer>
 </body>
